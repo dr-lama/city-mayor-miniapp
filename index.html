@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>City Mayor</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div id="app">
+
+    <div class="top-bar">
+      <div class="stat">😊 <span id="happiness">50</span></div>
+      <div class="stat">💰 <span id="economy">50</span></div>
+      <div class="stat">🛡 <span id="safety">50</span></div>
+      <div class="stat">🌱 <span id="ecology">50</span></div>
+    </div>
+
+    <div class="day-counter">
+      День <span id="day">1</span> / <span id="total-days">7</span>
+    </div>
+
+    <div id="event-box">
+      <p id="event-text"></p>
+    </div>
+
+    <div id="options"></div>
+
+    <div id="end-screen" class="hidden">
+      <div class="end-box">
+        <h2 id="end-title"></h2>
+        <p id="end-text"></p>
+        <p id="stats-text"></p>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
